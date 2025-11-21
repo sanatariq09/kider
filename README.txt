@@ -1,0 +1,2 @@
+Unzip into your webroot (e.g., htdocs/kider). Import init_slider_db.sql into MySQL. Then open /kider/admin/login.php and login with admin@gmail.com / 12345
+DB connection in config/db.php (root, no password, DB name slider_db).
